@@ -149,7 +149,7 @@ pricingBtn.addEventListener("click", () => {
 
 
 servicesBtn.addEventListener("click", () => {
-  document.location.href="index.html";
+  document.location.href="3d.html";
 });
 
 trainerBtn.addEventListener("click", () => {
@@ -168,7 +168,7 @@ window.addEventListener("DOMContentLoaded", () => {
       `Welcome back, ${userData.email}!`;
   } else {
     // if no user found, redirect to login
-    window.location.href = "login.html";
+    window.location.href = "index.html";
   }
 });
 
@@ -246,3 +246,14 @@ document.querySelectorAll(".hotspot").forEach(hs => {
 function goBack() {
 document.getElementById("bodyPanel").classList.remove("active");
 }
+
+
+
+//facalities
+
+const carousel = document.getElementById('carousel');
+const leftBtn = document.querySelector('.carousel-arrow.left');
+const rightBtn = document.querySelector('.carousel-arrow.right');
+
+rightBtn.onclick = () => carousel.scrollBy({left: 350, behavior: 'smooth'});
+leftBtn.onclick = () => carousel.scrollBy({left: -350, behavior: 'smooth'});

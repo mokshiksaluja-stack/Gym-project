@@ -4,13 +4,21 @@ html, body {
   height: 100%;
   margin: 0;
   padding: 0;
-  font-family: 'Montserrat', Arial, sans-serif;
-  background: #181c23;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: #000000;
   color: #d1ffe7;
   scroll-behavior: smooth;
   overflow-x: hidden;
-  font-family: monospace;
+
   
+}
+:root{
+  /* font buttoms and all other colors */
+  --bg-primary-color:#dbdfdd;
+  --body-primary-color:rgb(57, 104, 200);
+  --sha-primary-color:rgba(4, 28, 248, 0.5);
 }
 
 /* ===== BODY MODEL SECTION ===== */
@@ -96,7 +104,7 @@ html, body {
   }
   
   .body-panel h2 {
-    color: #5FFFA3;
+    color: var(--body-primary-color);
     margin-bottom: 15px;
     font-size: 1.5rem;
   }
@@ -110,7 +118,7 @@ html, body {
   }
   
   .panel-btn {
-    background: #5FFFA3;
+    background: var(--body-primary-color);
     color: #000;
     padding: 10px 16px;
     border-radius: 8px;
@@ -142,8 +150,9 @@ html, body {
   
   nav h1 {
     font-size: 48px;
-    color: #5FFFA3;
+    color: var(--bg-primary-color);
     animation: glowPulse 2.5s infinite ease-in-out; /* 🌟 Added glow animation */
+    margin-left: 60px;
   }
   
   .part2 {
@@ -156,7 +165,7 @@ html, body {
     font-size:22px;
     font-weight: 400;
     margin: 0;
-    color: #5FFFA3;
+    color:var(--bg-primary-color);
   }
   
   nav button {
@@ -164,8 +173,8 @@ html, body {
     font-size:20px;
     border-radius:16px;
     font-weight:600;
-    border:1px solid #5FFFA3;
-    background: #0A1522;
+    border:1px solid var(--body-primary-color);
+    background: #024291ba;
     color: #e2f1e9;
     cursor: pointer;
     animation: glowPulse 3s infinite ease-in-out; /* 🌟 Added subtle button glow */
@@ -175,16 +184,19 @@ html, body {
     height: 70%;
     width: 100%;
     display: flex;
+
+    justify-content: right;
     padding: 40px 50px;
   }
   .c1 {
     width: 45%;
-    margin-right: 40px;
+    margin-left: 70px ;
+    
   }
   .c1 h1 {
     font-size: 80px;
     margin-bottom: 30px;
-    color: #5FFFA3;
+    color: var(--bg-primary-color);
     animation: glowPulse 2.5s infinite ease-in-out; /* 🌟 Added glow for hero title */
   }
   .c1 p {
@@ -193,7 +205,7 @@ html, body {
     color: #d1ffe7;
   }
   .c1 button {
-    background: #5FFFA3;
+    background:var(--bg-primary-color);
     color: #222;
     border-radius: 10px;
     padding: 16px 40px;
@@ -217,7 +229,7 @@ html, body {
     width: 100%;
     display: flex;
     height: 90px;
-    background-color:  #c9ffe1;
+    background-color:  var(--bg-primary-color);
     justify-content: space-around;
     align-content: center;
     margin-top: 36px;
@@ -236,7 +248,7 @@ html, body {
     gap:30px;
   }
   .services h3 {
-    background: #5FFFA3;
+    background: var(--bg-primary-color);
     color: #181c23;
     border-radius: 14px;
     padding:10px 30px;
@@ -244,7 +256,7 @@ html, body {
   }
   .services p {
     font-size: 20px;
-    color: #d1ffe7;
+    color: var(--bg-primary-color);
   }
   .container {
     width: 94vw;
@@ -262,8 +274,8 @@ html, body {
     display: flex;
     box-shadow: 0 18px 36px rgba(48,255,206,0.15);
     background: rgba(7,18,31,0.9);
-    border:2px solid #5FFFA3;
-    color: #d1ffe7;
+    border:2px solid var(--body-primary-color);
+    color: var(--bg-primary-color);
     animation: glowPulse 4s infinite ease-in-out; /* 🌟 Card gentle shine */
   }
   .elem-black {
@@ -280,7 +292,7 @@ html, body {
   }
   .elemp1 h2 {
     font-size: 32px;
-    background: #5FFFA3;
+    background: var(--bg-primary-color);
     color: #181c23;
     border-radius: 20px;
     padding: 11px 25px;
@@ -288,7 +300,7 @@ html, body {
   }
   .elemp1 h4 {
     font-size: 22px;
-    color: #d1ffe7;
+    color: var(--bg-primary-color);
   }
   .elemp1 h4 i {
     font-size:24px;
@@ -302,13 +314,14 @@ html, body {
   }
   
   .pricing {
-    background: #bae4d8;
+    background: var(--bg-primary-color);
   }
   .section-titl {
     color: #222624;
     font-size: 68px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     margin-bottom: 32px;
-    font-family: monospace;
+
   }
   .pricing-cards {
     width: 90vw;
@@ -319,8 +332,8 @@ html, body {
   }
   .pricing-card {
     background: #22273a;
-    border: 2px solid #5FFFA3;
-    color: #d1ffe7;
+    border: 2px solid var(--body-primary-color);
+    color: var(--bg-primary-color);
     border-radius: 30px;
     width: 320px;
     margin: 18px;
@@ -329,7 +342,7 @@ html, body {
     animation: glowPulse 4s infinite ease-in-out; /* 🌟 Pricing card shine */
   }
   .pricing-card h3 {
-    color: #5FFFA3;
+    color: var(--body-primary-color);
     font-size: 30px;
     margin-bottom: 12px;
   }
@@ -373,81 +386,30 @@ html, body {
   
   /* Section Title */
   .section-title {
-    color: #5FFFA3;
+    color: var(--bg-primary-color);
     font-size: 34px;
     font-weight: 600;
     margin-bottom: 45px;
-    text-shadow: 0 0 10px rgba(95, 255, 163, 0.5);
+    text-shadow: 0 0 10px var(--sha-primary-color);
     animation: glowPulse 3s infinite ease-in-out;
   }
   
   /* Cards Layout */
-  .ai-cards {
-    width: 90%;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 50px;
-    justify-content: space-around;
-    ;
-  }
-  
-  /* Each Card */
-  .ai-card {
-    background: #131a1f;
-    border: 2px solid #5FFFA3;
-    border-radius: 16px;
-    width: 24vw;
-    min-width: 260px;
-    color: #C4FFD6;
-    overflow: hidden;
-    box-shadow: 0 0 10px rgba(95, 255, 163, 0.25);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-    transition-duration: 0.4s;
-  }
-  
-  .ai-card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-bottom: 2px solid #5FFFA3;
-    filter: brightness(0.9);
-    transition: filter 0.3s ease;
-  }
-  
-  .ai-card:hover  {
-    filter: brightness(1);
-  
-  }
-  
-  /* Card Text */
-  .ai-card h3 {
-    color: #5FFFA3;
-    font-size: 20px;
-    font-weight: bold;
-    margin: 18px 0 10px;
-  }
-  
-  .ai-card p {
-    font-size: 15px;
-    padding: 0 15px 20px;
-    line-height: 1.5;
-  }
   
   /* Hover Effects */
   .ai-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 0 25px rgba(95, 255, 163, 0.7),
-                0 0 50px rgba(95, 255, 163, 0.4);
+    box-shadow: 0 0 25px rgba(11, 50, 151, 0.7),
+                0 0 50px rgba(52, 172, 227, 0.89);
     animation: glowPulse 2s infinite ease-in-out;
     scale: 1.10;
   }
   
   /* Glow Animation */
   @keyframes glowPulse {
-    0% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
-    50% { box-shadow: 0 0 30px rgba(95, 255, 163, 0.9); }
-    100% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
+    0% { box-shadow: 0 0 10px rgba(11, 50, 151, 0.7); }
+    50% { box-shadow: 0 0 30px rgba(52, 172, 227, 0.89); }
+    100% { box-shadow: 0 0 10px rgba(11, 50, 151, 0.7); }
   }
   
   /* Responsive */
@@ -460,7 +422,7 @@ html, body {
   .section1 {
     position: relative;
     overflow: hidden;
-    background: #111615;
+    background: #00000000;
     
   }
   
@@ -486,183 +448,593 @@ html, body {
     backdrop-filter: blur(3px);
   }
   
-  /* ===============================
-     Modern Trainer Section
-     =============================== */
-  .trainers-section {
-    background:rgba(0, 0, 0, 0.931);
-    padding: 80px 0;
-    text-align: center;
-  }
   
-  .trainers-section .section-title {
-    font-size: 2.4rem;
-    font-weight: 700;
-    color: #111;
-    margin-bottom: 50px;
-  }
-  
-  .trainer-grid {
-    width:90%;
-    display: flex;
-    justify-content: space-between;
-    gap: 28px;
-    padding: 0 40px;
-  }
-  
-  .trainer-card {
-    background: #e9f0f9;
-    border-radius: 16px;
-    width: 500px;
-    height: 680px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
-    transition-duration: 0.5s;
-    transition: transform 1 ease;
-  }
-  .trainer-card:hover {
-    transform: translateY(-8px);
-    scale: 1.05;
-    box-shadow:0 16px 32px rgba(167, 240, 130, 0.815) ;
-  }
-  
-  .trainer-info-box {
-    background: #051309;
-    border-radius: 16px 16px 0 0;
-    padding: 20px;
-    text-align: left;
-  }
-  .stars {
-    color: #1e90ff;
-    font-size: 16px;
-    margin-bottom: 8px;
-  }
-  .trainer-info-box h3 {
-    color: #111;
-    font-size: 18px;
-    margin-bottom: 6px;
-    color:rgba(95, 255, 163, 0.9) ;
-  
-  }
-  .trainer-info-box p {
-    color: #444;
-    font-size: 14px;
-    line-height: 1.4;
-    margin-bottom: 12px;
-    color:#93e5b7;
-  
-  }
-  .load-more {
-    color: #1e90ff;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-  .load-more:hover {
-    color: #111;
-  }
-  
-  .trainer-media {
-    position: relative;
-    overflow: hidden;
-    border-radius: 0 0 16px 16px;
-  }
-  .trainer-media img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-    margin-top: auto;
-    border-bottom-left-radius: 16px;
-    border-bottom-right-radius: 16px;
-  }
-  
-  .trainer-media:hover img {
-    transform: scale(1.05);
-  }
-  .trainer-handle {
-    position: absolute;
-    bottom: 10px;
-    left: 10px;
-    background: rgba(0,0,0,0.6);
-    color: #fff;
-    padding: 4px 10px;
-    border-radius: 8px;
-    font-size: 13px;
-  }
-  .st {
-    color: #5FFFA3;
-    font-size: 68px;
-    font-weight: 600;
-    margin-bottom: 45px;
-    text-shadow: 0 0 10px rgba(95, 255, 163, 0.5);
-    animation: glowPulse 3s infinite ease-in-out;
-  }
-  @keyframes glowPulse {
-    0% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
-    50% { box-shadow: 0 0 25px rgba(95, 255, 163, 0.8); }
-    100% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
-  }
-  
-  /* ===============================
-     Transformation Section Styling
-     =============================== */
-  .transformations {
-    background: #11191f;
-    padding: 70px 0;
-  }
-  .transformation-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 28px;
-    padding: 20px 40px;
-  }
-  .transform-card {
-    background: #1c2434;
-    border-radius: 20px;
-    width: 320px;
-    color: #e1ffe8;
-    border: 2px solid #5FFFA3;
-    box-shadow: 0 8px 28px #0a1522;
-    padding: 18px;
-    text-align: center;
-    animation: glowPulse 4s infinite ease-in-out; /* 🌟 Transformation glow */
-  }
-  .before-after {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-  }
-  .before-after img {
-    width: 48%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 12px;
-  }
-  .transform-card h3 {
-    color: #5FFFA3;
-    margin: 12px 0 4px;
-  }
-  .transform-card p {
-    font-size: 14px;
-    color: #c9ffe1;
-  }
-  
-  .im {
-    height:400px;
-  }
-  .trainer-info-box {
-    padding-bottom: 0;
-  }
   
   /* ===============================
      ✨ Glowing Animation Effect
      =============================== */
-  @keyframes glowPulse {
-    0% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
-    50% { box-shadow: 0 0 25px rgba(95, 255, 163, 0.8); }
-    100% { box-shadow: 0 0 10px rgba(95, 255, 163, 0.4); }
+     @keyframes glowPulse {
+      0% { box-shadow: 0 0 10px rgba(11, 50, 151, 0.7); }
+      50% { box-shadow: 0 0 35px rgba(52, 172, 227, 0.89); }
+      100% { box-shadow: 0 0 10px rgba(11, 50, 151, 0.7); }
+    }
+
+
+
+
+/* updating the color scheme */
+
+
+/* ===== BODY MODEL SECTION ===== UPDATED FOR WRITING TEXT */
+
+#body-model {
+  background: #000;
+  color: #C4FFD6;
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  /* Updated to only center the content, not the panel itself */
+  display: flex;
+  flex-direction: column; /* Stack H1 on top of content */
+  justify-content: center;
+  align-items: center; 
+}
+
+/* New Content Wrapper to hold text, body, and right panel area */
+.body-container {
+    height: 100%; /* Take full height of #body-model */
+    width: 100%;
+    display: flex; /* Establish flex context */
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    position: relative;
+    /* This will contain the body-model-content and potentially overlap the body-panel */
+}
+
+/* This new element holds the left text and the body image stack */
+.body-model-content {
+    display: flex;
+    justify-content: center; /* Adjust this if you want the body more to the right */
+    align-items: center;
+    width: 100%;
+    max-width: 1400px; /* Optional: Limit max width for desktop view */
+    height: 100%;
+}
+
+
+/* ⭐ New Left Text Panel Styling */
+.left-text-panel {
+  /* This panel will take up the left space */
+  width: 50%; /* Adjust this to control how much space it takes */
+  height: 100%;
+  display: flex;
+  justify-content: flex-end; /* Push text to the right edge of its container */
+  align-items: center;
+  padding-right: 50px; /* Spacing between text and body model */
+  text-align: right;
+  line-height: 0.8; /* Reduce line height for a more compact, large text block */
+}
+
+.left-text-panel p {
+  /* Using 'p' here but you can use H1/H2 if you prefer semantic HTML */
+  font-size: 10.3vh; /* HUGE, relative to viewport height, for max impact */
+  font-weight: 900;
+  color: var(--bg-primary-color); /* A color that matches your glow scheme */
+  /* Add the glow effect to the text for a consistent look */
+  text-shadow: 0 0 10px rgba(11, 50, 151, 0.7), 0 0 20px rgba(52, 172, 227, 0.89); 
+}
+
+/* Adjust the image stack positioning/size to better align with the new layout */
+.image-stack {
+  position: relative;
+  width: 400px;    /* Adjust according to your image */
+  height: 700px;   /* match image height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Add some margin to the left if needed */
+  margin-left: 20px; 
+}
+
+/* Hide the old MOKSHIK titles which might interfere with the new structure */
+#body-model > h1, 
+.image-stack > h1 {
+    display: none;
+}
+
+
+
+
+
+body {
+  background: #181a20;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.premium-services {
+  padding: 60px 40px;
+  background: #21232b;
+  border-radius: 30px;
+  max-width: 1200px;
+  margin: 30px auto;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.24);
+  position: relative;
+}
+
+.services-header {
+  max-width: 730px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+  position: relative;
+}
+
+.services-subtitle {
+  color:var(--body-primary-color);
+  font-size: 70px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.services-title {
+  font-size: 3.0rem;
+  line-height: 1.2;
+  font-weight: 800;
+  margin: 18px 0;
+  color: #fff;
+}
+
+.highlight {
+  color: #f75c1f;
+}
+
+.services-desc {
+  color: #c8ced9;
+  font-size: 1.09rem;
+  margin-bottom: 20px;
+}
+
+.carousel-arrows {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.carousel-arrow {
+  background: #323543;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 1.7rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s;
+}
+
+
+
+
+
+
+.services-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 28px;
+  padding: 14px 0 18px 0;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.services-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.service-card {
+  flex: 0 0 310px;
+  background: #232435;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.21);
+  padding: 22px 20px 20px 20px;
+  margin-right: 0;
+  transition: transform 0.28s, box-shadow 0.28s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+  min-height: 390px;
+}
+
+.service-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+  margin-bottom: 18px;
+}
+
+.service-card h3 {
+  margin: 6px 0 6px 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--body-primary-color);
+}
+
+.service-card p {
+  font-size: 1.01rem;
+  line-height: 1.6;
+  color: #cad0e2;
+  margin-bottom: 0;
+}
+
+.service-card:hover {
+  transform: translateY(-14px) scale(1.045);
+  box-shadow: 0 14px 40px rgba(255,133,85,0.09), 0 8px 34px rgba(0,0,0,0.18);
+}
+
+@media (max-width: 850px) {
+  .premium-services {
+    padding: 32px 10px;
+    border-radius: 18px;
   }
+  .services-carousel {
+    gap: 18px;
+  }
+  .service-card {
+    flex: 0 0 240px;
+    font-size: 0.97rem;
+    min-height: 330px;
+  }
+}
+
+
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #101824 65%, #232942 100%);
+  /* Add your background image below: */
+  background-image: url(bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right top;
+  position: relative;
+  color: #f4f4fa;
+}
+
+/* Add a dark overlay for better text contrast */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 0 0;
+  background: linear-gradient(110deg, rgba(16,24,36, 0.93) 60%, rgba(35,41,66,0.95) 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Example header class; replace '.main-header' with your actual nav/header class */
+.main-header, nav, .navbar {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 58px 22px 38px;
+  background: rgba(31, 37, 50, 0.85);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 18px rgba(0,0,0,0.18);
+  border-radius: 0 0 22px 22px;
+}
+
+.main-header .logo, .navbar .logo {
+  font-size: 2rem;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.main-header ul, .navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+}
+
+.main-header ul li a,
+.navbar ul li a {
+  color: #e5e8ef;
+  font-size: 1.09rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-decoration: none;
+  padding: 8px 17px;
+  border-radius: 10px;
+  transition: color 0.23s, background 0.23s;
+}
+
+.main-header ul li a:hover,
+.navbar ul li a:hover {
+  background: #242847;
+  color: #ff835a;
+}
+
+.contact-btn {
+  background: #ff835a;
+  color: #fff;
+  border: none;
+  font-size: 1.08rem;
+  font-weight: 700;
+  border-radius: 13px;
+  padding: 10px 28px;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(255,131,90,0.13);
+  margin-left: 30px;
+  transition: background 0.24s;
+}
+
+.contact-btn:hover {
+  background: #fb5505;
+}
+
+
+
+
+
+
+
+/* updated trainers page */
+
+body {
+  background: linear-gradient(115deg, #161925 70%, #283148 100%);
+  background-image: url('your-background-image.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Add overlay for better readability */
+.trainers-section {
+  padding: 70px 0 50px 0;
+  background: linear-gradient(120deg, rgba(20,25,38,0.95) 78%, rgba(40,49,72,0.97) 100%);
+  border-radius: 0 0 42px 42px;
+  box-shadow: 0 12px 38px rgba(0,0,0,0.21);
+  min-height: 100vh;
+  position: relative;
+}
+
+.st {
+  text-align: center;
+  font-size: 2.7rem;
+  font-weight: 900;
+  letter-spacing: 2.5px;
+  margin-bottom: 48px;
+  color: #f6f7fa;
+  text-shadow: 0 2px 18px #22284A, 0 0 10px #f85a1a55;
+  background: linear-gradient(92deg,#fff 70%,#f85a1a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.trainer-grid {
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.trainer-card {
+  background: linear-gradient(118deg, rgba(28,34,58,0.98) 60%, rgba(62,72,126,0.93) 100%);
+  border-radius: 22px;
+  box-shadow: 0 9px 35px rgba(255,131,90,0.09), 0 8px 44px rgba(36,48,99,0.2);
+  overflow: hidden;
+  width: 335px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  transition: transform 0.27s, box-shadow 0.27s;
+  
+}
+
+.trainer-card:hover {
+  transform: translateY(-7px) scale(1.032);
+  box-shadow: 0 14px 55px rgba(249,105,44,0.17), 0 17px 68px rgba(38,49,95,0.34);
+}
+
+.trainer-info-box {
+  padding: 32px 28px 20px 28px;
+  color: #eaf3ff;
+  z-index: 2;
+}
+
+.trainer-info-box h3 {
+  font-size: 1.34rem;
+  color: #f85a1a;
+  margin: 0 0 13px 0;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.trainer-info-box p {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+  color: #c7d3e5;
+}
+
+.stars {
+  color: #ffe480;
+  letter-spacing: 2px;
+  font-size: 1.16rem;
+  margin-bottom: 6px;
+}
+
+.load-more {
+  color: #f85a1a;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-top: 8px;
+  display: inline-block;
+  transition: color .24s;
+}
+
+.load-more:hover {
+  color: #ffe480;
+}
+
+.trainer-media {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0;
+  padding-bottom: 14px;
+}
+
+.im {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-bottom: 2.6px solid #f85a1a;
+  box-shadow: 0 8px 32px rgba(255,90,45,0.13), 0 1px 5px rgba(0,0,0,0.17);
+  border-radius: 0 0 16px 16px;
+}
+
+.trainer-handle {
+  position: absolute;
+  bottom: 12px;
+  left: 18px;
+  background: #232846cc;
+  color: #fff;
+  font-size: 0.95rem;
+  padding: 5px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 900px) {
+  .trainer-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 34px;
+  }
+  .trainer-card {
+    width: 84vw;
+    min-width: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  .st {
+    font-size: 1.55rem;
+    margin-bottom: 35px;
+  }
+  .trainer-card {
+    min-height: 370px;
+    padding: 0;
+  }
+  .trainer-info-box {
+    padding: 16px 8px 15px 12px;
+    font-size: 0.96rem;
+  }
+}
+
+
+
+/* footer */
+
+.site-footer {
+  background: linear-gradient(92deg, #23242D 70%, #181A20 100%);
+  padding: 54px 0 44px 0;
+  text-align: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+  box-shadow: 0 -6px 36px rgba(0,0,0,0.20);
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #FAFAF9;
+  letter-spacing: 4px;
+  text-shadow: 0 2px 18px #22284A;
+}
+
+.footer-copy {
+  color: #F5F3ED;
+  font-size: 1.33rem;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.footer-social a {
+  display: inline-block;
+  transition: opacity .2s, transform .2s;
+  opacity: 0.81;
+}
+
+.footer-social a:hover {
+  opacity: 1;
+  transform: scale(1.24);
+}
+
+.site-footer svg {
+  vertical-align: middle;
+  stroke: #FAFAF9;
+}
+
+@media (max-width: 750px) {
+  .site-footer {
+    padding: 32px 0;
+  }
+  .footer-content {
+    gap: 22px;
+  }
+  .footer-logo { font-size: 1.6rem; }
+  .footer-copy { font-size: 1rem; }
+  .footer-social svg { height: 23px; }
+}
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #101824 65%, #232942 100%);
+  /* Add your background image below: */
+  background-image: url(bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right top;
+  position: relative;
+  color: #f4f4fa;
+}
+
+
+#exerciseList{
+  color: var(--bg-primary-color);
+}

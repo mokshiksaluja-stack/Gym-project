@@ -1,92 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #000;
-    color: white;
-    overflow: hidden;
-  }
-  
-  .container {
-    position: relative;
-    height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  
-  .image-stack {
-    position: absolute;
-    /* max-height: 90vh; */
-    top:10%;
-    left:40%;
-  }
-  
-  .body-img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    max-height: 90vh;
-    opacity: 0;
-    pointer-events: none;
-  }
-  
-  .base {
-    opacity: 1 !important; /* Base always visible */
-    z-index: 1;
-  }
-  
-  .highlight {
-    z-index: 2; /* Always above base */
-  }
-  
-  .hotspot {
-    position: absolute;
-    border-radius: 50%;
-    cursor: pointer;
-    /* background: rgba(0, 255, 150, 0.25); */
-    /* border: 1px solid #0f0; */
-    transition: transform 0.2s;
-    z-index: 5;
-  }
-  
-  .hotspot:hover {
-    transform: scale(1.2);
-    /* background: rgba(0, 255, 150, 0.5); */
-  }
-  
-  .panel {
-    position: fixed;
-    top: 0;
-    right: -50%;
-    width: 40%;
-    height: 100%;
-    background: #111;
-    padding: 20px;
-    box-shadow: -4px 0 10px rgba(0,0,0,0.6);
-    transition: right 0.8s ease;
-    overflow-y: auto;
-    z-index: 10;
-  }
-  
-  .panel.active {
-    right: 0;
-  }
-  
-  .exercise {
-    background: #222;
-    margin: 10px 0;
-    padding: 15px;
-    border-radius: 8px;
-  }
-  
-  button {
-    margin-top: 20px;
-    padding: 10px 15px;
-    border: none;
-    background: limegreen;
-    color: white;
-    font-size: 16px;
-    border-radius: 6px;
-    cursor: pointer;
-  }
-  
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #151e2d 0%, #243857 50%, #121824 100%);
+  color: #e5e9f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-box {
+  background: rgba(23, 34, 54, 0.95);
+  border: 1px solid rgba(63, 123, 255, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 4px 38px 0 rgba(36, 102, 241, 0.17);
+  padding: 3rem 2.5rem;
+  width: 350px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+
+.login-box:hover {
+  box-shadow: 0 0 42px 8px rgba(36, 102, 241, 0.28);
+}
+
+.logo {
+  font-family: "Oswald", sans-serif;
+  font-size: 2.8rem;
+  color: #e2e8ff;
+  letter-spacing: 2px;
+  text-shadow: 0 0 18px #254cfa;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-weight: 500;
+  color: #f9faff;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  font-size: 0.98rem;
+  color: #b4bed2;
+  margin-bottom: 2rem;
+}
+
+.input-group {
+  margin-bottom: 1.3rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  color: #2466f1;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: #192338;
+  border: 1px solid #252b4a;
+  border-radius: 10px;
+  color: #e6eaf9;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 0 0px 0px transparent;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input-group input:focus {
+  border: 1px solid #2466f1;
+  box-shadow: 0 0 15px 0 rgba(36,102,241,0.30);
+}
+
+.btn {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #2466f1 70%, #274b8c 100%);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 22px 0 rgba(36,102,241,0.5);
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #274b8c 0%, #2466f1 100%);
+  transform: scale(1.04);
+  box-shadow: 0 0 32px 2px rgba(36,102,241,0.7);
+}
+
+.signup-text {
+  margin-top: 1.5rem;
+  font-size: 0.88rem;
+  color: #c7d1e8;
+}
+
+.signup-text a {
+  color: #2466f1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-text a:hover {
+  text-shadow: 0 0 14px #2466f1;
+}
+
+/* Blue Pulse Glow Animation */
+@keyframes bluePulse {
+  0% { box-shadow: 0 0 14px 0 rgba(36, 102, 241, 0.5); }
+  50% { box-shadow: 0 0 30px 6px rgba(36, 102, 241, 0.7); }
+  100% { box-shadow: 0 0 14px 0 rgba(36, 102, 241, 0.5); }
+}
+
+.login-box:hover .logo {
+  animation: bluePulse 2.5s infinite;
+}
